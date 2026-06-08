@@ -12,7 +12,7 @@
 - 🌱 Learning more about **deep learning, data engineering, and AI app development**
 - 💡 Interested in building **AI-powered applications** (news reader, analytics dashboards)
 - 🎮 In my free time I play **Valorant**
-- 📫 Reach me: **<your-email@example.com>**
+- 📫 Reach me: **<phucleo03092006@gmail.com>**
 
 ---
 
